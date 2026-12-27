@@ -1,0 +1,29 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+reports.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+
+# Local documents, slide artifacts, generated scripts, and student project documents
+*.docx
+*.pdf
+generate_*.py
+fix_*.py
+align_*.py
+rgmcet_*.png
+PROJECT_PROPOSAL.md
